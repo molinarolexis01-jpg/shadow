@@ -1,0 +1,89 @@
+{
+    "global_stats": {
+        "total_downloaded": 112412841246,
+        "total_uploaded": 15913531977,
+        "videos_converted": 478
+    },
+    "user_stats_dia": {
+        "6237974157": {
+            "downloaded": 1390203438,
+            "uploaded": 210953038,
+            "conversions": 5
+        }
+    },
+    "user_plan": {
+        "6237974157": {
+            "user_names": "\u0f12 (\ud835\udc12\ud835\udc21\ud835\udc1a\ud835\udc1d\ud835\udc28\ud835\udc30)_(\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad\ud807\udcad)_(\ud835\udc04\ud835\udc26\ud835\udc22\ud835\udc27\ud835\udc1e\ud835\udc27\ud835\udc1c\ud835\udc22\ud835\udc1e) \u0f12",
+            "fecha": "2025/09/08 20:00:46",
+            "referidos": 1
+        },
+        "6321978348": {
+            "user_names": "\u262c\u06dd \ud835\udd77\ud835\udd9a\ud835\udd9f \u06dd \u262c",
+            "fecha": "2025/09/09 02:42:29",
+            "referidos": 0
+        },
+        "7620335193": {
+            "user_names": "\ud83d\udc09\ud83c\udf0dDragon",
+            "fecha": "2025/09/12 20:47:25",
+            "referidos": 6
+        },
+        "1155063846": {
+            "user_names": "Julyyyy",
+            "fecha": "2025/09/12 21:10:12",
+            "referidos": 0
+        },
+        "6353591829": {
+            "user_names": "\ua9c1\u2015\u262c\u2469\ud835\udc0b\ud835\udc1a\ud835\udc26\ud835\udc22\ud835\udc27\ud835\udc1e \ud835\udc18\ud835\udc1a\ud835\udc26\ud835\udc1a\ud835\udc25\u2469\u262c\u2015\ua9c2",
+            "fecha": "2025/09/12 23:17:28",
+            "referidos": 0
+        },
+        "7595484762": {
+            "user_names": "Hansel",
+            "fecha": "2025/09/12 23:49:21",
+            "referidos": 0
+        },
+        "6502882004": {
+            "user_names": "D",
+            "fecha": "2025/09/13 05:21:38",
+            "referidos": 0
+        },
+        "7073607642": {
+            "user_names": "Leo",
+            "fecha": "2025/09/13 10:32:26",
+            "referidos": 0
+        },
+        "7200927436": {
+            "user_names": "Karla",
+            "fecha": "2025/09/13 11:15:33",
+            "referidos": 0
+        },
+        "7516890085": {
+            "user_names": "Lester",
+            "fecha": "2025/09/13 14:17:04",
+            "referidos": 0
+        },
+        "7000915126": {
+            "user_names": "Karla",
+            "fecha": "2025/09/24 13:42:20",
+            "referidos": 0
+        },
+        "6338876666": {
+            "user_names": "\u2022\u2728\u2661\ud83c\udf3c\u2022\u00b0\u01fa\u00ff\ud835\udcb6\ud835\udc94\u0aef\u00b0\u2022\ud83c\udf3c\u2661\u2728\u2022",
+            "fecha": "2025/11/16 09:30:12",
+            "referidos": 0
+        }
+    },
+    "user_setting": {
+        "6502882004": {
+            "resolution": "256x144",
+            "audio_bitrate": "64k",
+            "codec": "libx264",
+            "preset": "superfast",
+            "audio_codec": "aac",
+            "crf": "40",
+            "fps": "24"
+        }
+    },
+    "last_reset": "2026-09-26 03:36:22",
+    "restarts": {}
+}

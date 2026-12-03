@@ -1,0 +1,7 @@
+pyrogram
+humanize
+flask
+pytz
+tgcrypto
+ffmpeg
+psutil
